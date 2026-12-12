@@ -53,7 +53,7 @@
           "type": "git"
         },
         {
-          "foreground": "#3C873A",
+          "foreground": "p:git",
           "options": {
             "fetch_package_manager": true,
             "npm_icon": "\ue5fa ",
@@ -64,85 +64,85 @@
           "type": "node"
         },
         {
-          "foreground": "#FFE873",
+          "foreground": "p:git",
           "style": "plain",
           "template": "({{ if .Error }}{{ .Error }}{{ else }}{{ if .Venv }}venv {{ end }}\ue235 {{ .Full }}{{ end }}) ",
           "type": "python"
         },
         {
-          "foreground": "#ec2729",
+          "foreground": "p:git",
           "style": "plain",
           "template": "({{ if .Error }}{{ .Error }}{{ else }}\ue256 {{ .Full }}{{ end }}) ",
           "type": "java"
         },
         {
-          "foreground": "#0d6da8",
+          "foreground": "p:git",
           "style": "plain",
           "template": "({{ if .Unsupported }}\uf071{{ else }}\ue77f {{ .Full }}{{ end }}) ",
           "type": "dotnet"
         },
         {
-          "foreground": "#06aad5",
+          "foreground": "p:git",
           "style": "plain",
           "template": "({{ if .Error }}{{ .Error }}{{ else }}\ue65e {{ .Full }}{{ end }}) ",
           "type": "go"
         },
         {
-          "foreground": "#925837",
+          "foreground": "p:git",
           "style": "plain",
           "template": "({{ if .Error }}{{ .Error }}{{ else }}\ue68b {{ .Full }}{{ end }}) ",
           "type": "rust"
         },
         {
-          "foreground": "#055b9c",
+          "foreground": "p:git",
           "style": "plain",
           "template": "({{ if .Error }}{{ .Error }}{{ else }}\ue798 {{ .Full }}{{ end }}) ",
           "type": "dart"
         },
         {
-          "foreground": "#ce092f",
+          "foreground": "p:git",
           "style": "plain",
           "template": "({{ if .Error }}{{ .Error }}{{ else }}\ued4b {{ .Full }}{{ end }}) ",
           "type": "angular"
         },
         {
-          "foreground": "#de1f84",
+          "foreground": "p:git",
           "style": "plain",
           "template": "({{ if .Error }}{{ .Error }}{{ else }}aurelia {{ .Full }}{{ end }}) ",
           "type": "aurelia"
         },
         {
-          "foreground": "#ffffff",
+          "foreground": "p:git",
           "style": "plain",
           "template": "<#1e293b>({{ if .Error }}{{ .Error }}{{ else }}nx {{ .Full }}{{ end }}<#1e293b>) ",
           "type": "nx"
         },
         {
-          "foreground": "#359a25",
+          "foreground": "p:git",
           "style": "plain",
           "template": "({{ if .Error }}{{ .Error }}{{ else }}\ue624 {{ .Full }}{{ end }}) ",
           "type": "julia"
         },
         {
-          "foreground": "#9c1006",
+          "foreground": "p:git",
           "style": "plain",
           "template": "({{ if .Error }}{{ .Error }}{{ else }}\ue605 {{ .Full }}{{ end }}) ",
           "type": "ruby"
         },
         {
-          "foreground": "#5398c2",
+          "foreground": "p:git",
           "style": "plain",
           "template": "({{ if .Error }}{{ .Error }}{{ else }}\ue754 {{ .Full }}{{ end }}) ",
           "type": "azfunc"
         },
         {
-          "foreground": "#faa029",
+          "foreground": "p:git",
           "style": "plain",
           "template": "({{.Profile}}{{if .Region}}@{{.Region}}\ue0ef {{end}}) ",
           "type": "aws"
         },
         {
-          "foreground": "#316ce4",
+          "foreground": "p:git",
           "style": "plain",
           "template": "({{.Context}}{{if .Namespace}} :: {{.Namespace}}{{end}}) ",
           "type": "kubectl"
