@@ -2,8 +2,8 @@
   "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
   "palette": {
         "os": "#37EBF3", 
-        "chevron": "#CB1DCD",
-        "filepath": "#1AC5B0",
+        "chevron": "#37EBF3",
+        "filepath": "#CB1DCD",
         "git": "#FDF500",
         "hostname":  "#37EBF3"
   },
