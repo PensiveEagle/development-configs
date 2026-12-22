@@ -3,9 +3,9 @@
   "palette": {
         "os": "#37EBF3", 
         "chevron": "#37EBF3",
-        "filepath": "#CB1DCD",
+        "filepath": "#742D8B",
         "git": "#FDF500",
-        "hostname":  "#37EBF3"
+        "hostname":  "#CB1DCD"
   },
   "blocks": [
     {
